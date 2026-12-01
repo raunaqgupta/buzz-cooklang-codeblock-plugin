@@ -1,0 +1,6 @@
+{
+  "id": "buzz-cooklang-codeblock-plugin",
+  "name": "Cooklang recipes",
+  "apiVersion": 1,
+  "description": "Render cooklang code blocks in conversations as recipe cards."
+}

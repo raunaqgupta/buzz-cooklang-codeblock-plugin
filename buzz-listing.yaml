@@ -1,0 +1,9 @@
+tagline: Render cooklang code blocks as recipe cards
+description: |
+  Fenced code blocks tagged `cooklang` or `cook` render as a recipe card with
+  metadata, merged ingredients, cookware and a numbered method, with
+  ingredients, cookware and timers highlighted in each step.
+category: productivity
+tags: [cooklang, recipes, code-blocks]
+links:
+  docs: https://github.com/raunaqgupta/buzz-cooklang-codeblock-plugin#readme
