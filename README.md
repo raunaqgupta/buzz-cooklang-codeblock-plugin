@@ -2,6 +2,8 @@
 
 A [Buzz](https://github.com/block/buzz-app) plugin that renders fenced code blocks tagged `cooklang` (or `cook`) in conversations as a recipe card: metadata, ingredients, cookware and a numbered method. It's a port of the [Obsidian cooklang codeblock plugin](https://github.com/raunaqgupta/obsidian-cooklang-codeblock-plugin).
 
+![A cooklang recipe rendered as a recipe card in a Buzz thread](assets/plugin-in-use.png)
+
 ````
 ```cooklang
 >> title: Pancakes
